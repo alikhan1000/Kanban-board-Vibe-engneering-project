@@ -1,4 +1,4 @@
-# Northstar Kanban
+#  Kanban board
 
 A frontend-only Next.js Kanban MVP with five fixed columns, cards, drag-and-drop, and day/night themes.
 
